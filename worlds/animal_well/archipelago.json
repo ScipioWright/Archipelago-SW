@@ -1,5 +1,6 @@
 {
   "game": "ANIMAL WELL",
   "minimum_ap_version": "0.6.4",
-  "world_version": "0.5.6"
+  "world_version": "0.5.7",
+  "authors": ["ScipioWright", "RoobyRoo", "Franklesby", "Dicene", "Froggle", "Dregu"]
 }
